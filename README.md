@@ -1,47 +1,80 @@
-# Hi there 👋 I'm Madhan
+# 👋 Hi, I'm Madhan Kumar R
 
-### 🎓 BCA Graduate | Fresher | Data Science Enthusiast | AI Explorer
+### 🤖 AI & Machine Learning Enthusiast | Data Analyst | Python Developer
 
-- 🔭 I’m currently working on projects involving **Machine Learning**, **Deep Learning**, and **Computer Vision**
-- 🌱 I’m learning more about **CNNs**, **ANNs**, and **NLP**
-- 💬 Ask me about **Python, MySQL, Pandas, Numpy, ML, DL**
-- 📊 I enjoy visualizing data using **matplotlib (plt)** and related tools
-- 🤝 I’m open to internship or entry-level opportunities in **Data Science / AI**
-- 🌐 Connect with me on [LinkedIn](https://www.linkedin.com/in/madhan-kumar-datascience/)
-- 📫 How to reach me: Use LinkedIn or GitHub
+MCA Graduate from Anna University with a strong interest in Artificial Intelligence, Machine Learning, and Data Analytics. I enjoy building practical projects, exploring new technologies, and solving real-world problems through data and AI.
+
+- 🔭 **Working on:** AI, Machine Learning, and Data Analytics projects.
+- 🌱 **Exploring:** Generative AI, LLMs, RAG, NLP, and AI Agents.
+- 💻 **Technical Skills:** Python, SQL, Pandas, NumPy, Scikit-learn, TensorFlow, and PyTorch.
+- 📊 **Data & Visualization:** Power BI, Excel, Matplotlib, Seaborn, and MySQL.
+- 🧠 **AI Tools:** LangChain, Hugging Face, OpenAI API, and Ollama.
+- 🚀 **Interests:** AI Engineering, Machine Learning, and Data Science.
+- 🏅 **Certification:** IBM Certified in Data Science.
+- 🤝 Open to opportunities in AI, Machine Learning, and Data Analytics.
 
 ---
 
-### ⚒️ Technologies & Tools I Use
+## 🛠️ Technologies & Tools
+
+**Languages & Database**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+
+**Data Analysis & Visualization**
+
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/Numpy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-ffffff?style=for-the-badge&logo=matplotlib&logoColor=black)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+
+**AI, Machine Learning & Generative AI**
+
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+
+**Development Tools**
+
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-009688?style=for-the-badge)
-![Deep Learning](https://img.shields.io/badge/Deep%20Learning-673ab7?style=for-the-badge)
-![AI](https://img.shields.io/badge/AI-black?style=for-the-badge)
-![Computer Vision](https://img.shields.io/badge/Computer%20Vision-darkblue?style=for-the-badge)
-![CNN](https://img.shields.io/badge/CNN-orange?style=for-the-badge)
-![ANN](https://img.shields.io/badge/ANN-green?style=for-the-badge)
-![NLP](https://img.shields.io/badge/NLP-purple?style=for-the-badge)
 
 ---
 
-### 📈 GitHub Stats
+## 🚀 Featured Projects
 
-![Madhan's GitHub Stats](https://github-readme-stats.vercel.app/api?username=madhanMK27&show_icons=true&theme=radical)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=madhanMK27&layout=compact&theme=radical)
+- **Text-to-SQL AI Assistant with Self-Correction** – Converts natural language questions into SQL queries using an LLM, with automatic SQL correction and retry.
+- **Retail Sales Revenue Prediction** – Machine Learning project using Random Forest to predict sales revenue.
 
----
-
-### 🔗 Connect with me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/madhan-kumar-datascience/)
-[![GitHub](https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/madhanMK27)
+Explore my repositories for more projects and development work.
 
 ---
 
-_🚀 Eager to learn, ready to grow, and excited to start my journey in Tech!_
+## 📊 GitHub Statistics
+
+![Madhan's GitHub Stats](https://github-readme-stats.vercel.app/api?username=madhanMK27&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=madhanMK27&layout=compact&theme=tokyonight&hide_border=true)
+
+---
+
+## 🤝 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/madhan-kumar-datascience/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/madhanMK27)
+
+---
+
+⭐ *Learning continuously, building meaningful projects, and turning ideas into practical solutions.*
