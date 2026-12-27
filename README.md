@@ -64,9 +64,10 @@ Explore my repositories for more projects and development work.
 
 ## 📊 GitHub Statistics
 
-![Madhan's GitHub Stats](https://github-readme-stats.vercel.app/api?username=madhanMK27&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=madhanMK27&layout=compact&theme=tokyonight&hide_border=true)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=madhanMK27&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=madhanMK27&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+</p>
 
 ---
 
